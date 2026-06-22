@@ -1,0 +1,10 @@
+{
+  "board": "Aboriginal",
+  "moderators": [],
+  "rules": "劣文規範：謾罵、政治、洗版、引戰、爭議、無意義文，一律給予劣文外加90天水桶。同性戀相關活動無關版旨不列入討論。",
+  "rules_source": "置底文 [公告] 劣文規範 (Trunicht)",
+  "watermark": {"last_index": 4632, "last_time": "Wed Jun 17 01:12:44 2026", "last_aid": "1gCOGEr5"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "4631-4632", "checked": 2, "violation_count": 0, "violations": []}
+  ]
+}

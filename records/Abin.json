@@ -1,0 +1,10 @@
+{
+  "board": "Abin",
+  "moderators": [],
+  "rules": "未取得明確板規（置底為鑌果室守則/出沒訊息/室友名單等）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 1248, "last_time": "Tue Jan 28 22:27:03 2020", "last_aid": "1UC4IvzA"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "1247-1248", "checked": 2, "violation_count": 0, "violations": []}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "board": "A-SI-55-1T",
+  "moderators": [],
+  "rules": "未取得板規（無置底文）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 356, "last_time": "Mon Aug  7 02:01:58 2017", "last_aid": "1PXrcOxt"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "354-356", "checked": 3, "violation_count": 0, "violations": []}
+  ]
+}

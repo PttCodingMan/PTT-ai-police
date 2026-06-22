@@ -1,0 +1,10 @@
+{
+  "board": "ADDD_Service",
+  "moderators": [],
+  "rules": "臺大行政小組組務板板規：本板僅限發表與臺大行政小組有關之文章；分類[看板][板主][申請][罷免][申訴][問題][建議]；禁人身攻擊/挑釁/引戰；結案不得回覆。",
+  "rules_source": "置底文 [公告] 臺大行政小組組務板板規 (littlebike)",
+  "watermark": {"last_index": 22, "last_time": "Sat Apr  3 10:34:27 2021", "last_aid": "1WPzGqUy"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "21-22", "checked": 2, "violation_count": 0, "violations": []}
+  ]
+}

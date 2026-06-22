@@ -1,0 +1,18 @@
+{
+  "board": "AGECR99",
+  "moderators": [],
+  "rules": "未取得板規（置底文讀取失敗/無板規）；依通用 PTT 規則（等同站規）判定。本板為台大農業經濟學系 R99 碩士班班板，活動止於 2014。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 235, "last_time": "Sun Mar 16 00:56:42 2014", "last_aid": "1J98PCb2"},
+  "scans": [
+    {
+      "scanned_at": "2026/06/22",
+      "range": "216-235",
+      "checked": 20,
+      "violation_count": 1,
+      "violations": [
+        {"index": 0, "aid": "(多篇 217/219/221/222/224)", "title": "ASES/TMBA 社課網宣跨板大量轉貼", "author": "Poppert/ASESer/vincent19871", "types": ["跨板大量轉貼洗版", "廣告/網宣"], "severity": "低", "rule": "通用站規：跨板大量轉貼洗版、廣告網宣", "evidence": "ASES-Taiwan、TMBA 社課/招生網宣由同人(ASESer、lenzreyl、Poppert)以『轉錄至看板』方式群發至 50+ 個班板(含本板)，屬系統性跨板洗版式宣傳。", "action": "死板無版主、皆為 2011 年舊文，建議僅記錄不處理；如為活躍板可提醒勿跨板群發網宣。"}
+      ]
+    }
+  ]
+}

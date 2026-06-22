@@ -1,0 +1,10 @@
+{
+  "board": "AcidRock",
+  "moderators": [],
+  "rules": "未取得板規（無置底文）；依通用 PTT 規則（等同站規）判定。本板為迷幻搖滾音樂板。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 419, "last_time": "Wed Sep 27 22:54:20 2023", "last_aid": "1b548UTQ"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "418-419", "checked": 2, "violation_count": 0, "violations": []}
+  ]
+}

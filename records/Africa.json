@@ -1,0 +1,12 @@
+{
+  "board": "Africa",
+  "moderators": [],
+  "rules": "非洲文化討論板板規：本板討論非洲大小事(音樂/舞蹈/電影/旅行/文化生活)及衍生文化(森巴/卡波耶拉)。一、嚴禁人身攻擊 二、批評須言之有物理性客觀 三、一行文請用推文、盡量不用注音文。",
+  "rules_source": "置底文 [公告] 板規與本板走向 (fwr)",
+  "watermark": {"last_index": 1455, "last_time": "Thu Feb  5 13:02:11 2026", "last_aid": "1fX2HLnE"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "1454-1455", "checked": 2, "violation_count": 1, "violations": [
+      {"index": 1455, "aid": "1fX2HLnE", "title": "賣非洲sim卡兩張", "author": "yoyofamilys", "types": ["交易文/與板旨無關", "標題缺分類標籤"], "severity": "低", "rule": "通用站規：與板旨(非洲文化討論)無關之買賣交易文、標題無分類標籤", "evidence": "本板為非洲文化討論板(非交易板)，此文為個人二手轉賣非洲 SIM 卡(台幣400元)之交易文，標題亦無分類標籤。屬個人非營利轉讓，故僅低度。", "action": "建議引導至適當交易板或請補分類；無版主，僅記錄供裁量。"}
+    ]}
+  ]
+}

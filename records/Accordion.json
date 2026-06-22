@@ -1,0 +1,10 @@
+{
+  "board": "Accordion",
+  "moderators": [],
+  "rules": "發文注意事項（分類：情報/心得/疑問/討論/新聞/版友/盟說/公告）；依通用 PTT 規則補充。",
+  "rules_source": "置底文 [公告] 發文注意事項 (purplelisa)",
+  "watermark": {"last_index": 224, "last_time": "Sat Apr 27 15:17:19 2024", "last_aid": "1cBAQ1TD"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "223-224", "checked": 2, "violation_count": 0, "violations": []}
+  ]
+}

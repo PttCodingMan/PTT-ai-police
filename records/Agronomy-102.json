@@ -1,0 +1,19 @@
+{
+  "board": "Agronomy-102",
+  "moderators": [],
+  "rules": "未取得獨立板規（置底讀取失敗）；依通用 PTT 規則（等同站規）判定。本板為台大農藝系 102 級班板，活動止於 2019。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 23, "last_time": "Tue Mar 12 08:30:18 2019", "last_aid": "1SXlsTkH"},
+  "scans": [
+    {
+      "scanned_at": "2026/06/22",
+      "range": "14-23",
+      "checked": 10,
+      "violation_count": 2,
+      "violations": [
+        {"index": 23, "aid": "1SXlsTkH", "title": "[心得]p幣缺缺", "author": "yamatosander", "types": ["複製貼上灌水", "洗P幣", "無實質內容"], "severity": "低", "rule": "通用站規：複製貼上/無實質內容灌水文", "evidence": "整篇複製《出師表》全文，作者自承推文『複製貼上竟然只有1p』，純為賺 P 幣灌水。", "action": "死板無版主，建議僅記錄；活躍板可提醒勿複製貼上洗 P 幣。"},
+        {"index": 0, "aid": "(16/17/19/21)", "title": "羽球賽/合唱團跨板網宣轉錄", "author": "nephelai/ivanxx0633/candy159741", "types": ["跨板網宣轉錄"], "severity": "低", "rule": "通用站規：跨板轉貼網宣", "evidence": "NTUbadminton 新生盃/台大盃、NChorus 星韻合唱團招生網宣轉錄至本班板，屬班板常見社團宣傳。", "action": "輕微，記錄即可。"}
+      ]
+    }
+  ]
+}

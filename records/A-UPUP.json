@@ -1,0 +1,12 @@
+{
+  "board": "A-UPUP",
+  "moderators": [],
+  "rules": "未取得板規（無置底文）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 3801, "last_time": "Thu Dec  5 18:10:52 2024", "last_aid": "1dKNmkCX"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "3800-3801", "checked": 2, "violation_count": 1, "violations": [
+      {"index": 3801, "aid": "1dKNmkCX", "title": "德州撲克常見的策略", "author": "zoo2213", "types": ["廣告/拉客", "賭博/可能違法工具推銷", "境外洗版"], "severity": "高", "rule": "通用站規：禁廣告/業配、禁賭博/違法交易、與板旨無關洗版", "evidence": "俄羅斯 IP 帳號發表德州撲克外掛 AI『NZT撲克AI』推銷文，文末留 Telegram:@NZT_Support21、QQ:1975756793、微信:NZT_Support、LINE:nztpoker ai 等多個聯絡方式拉客，並附 imgur 產品截圖。本板為『團體◎天祐台灣!台灣加油!』，與內容完全無關，屬境外賭博外掛廣告。", "action": "建議立即刪除並水桶該帳號(境外賭博外掛廣告)。無版主，建議向群組/站方檢舉處理"}
+    ]}
+  ]
+}

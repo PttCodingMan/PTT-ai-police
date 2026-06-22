@@ -1,0 +1,12 @@
+{
+  "board": "adulation",
+  "moderators": [],
+  "rules": "置底公告[刻意衝文數]：禁止刻意衝文章數/洗版(一篇兩三行卻一天po好幾次)；其餘依通用 PTT 規則。本板為感恩心情板。",
+  "rules_source": "置底文 [公告] 刻意衝文數 (oknana)",
+  "watermark": {"last_index": 3711, "last_time": "Sat Apr 18 22:25:34 2026", "last_aid": "1fuvHYCT"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "3710-3711", "checked": 2, "violation_count": 1, "violations": [
+      {"index": 3711, "aid": "1fuvHYCT", "title": "人生漫漫，成也在我，敗也在我", "author": "HoEva", "types": ["宗教/團體置入行銷", "導流連結", "洗版"], "severity": "中", "rule": "通用站規：變相宗教/團體宣傳行銷、純導流連結；置底公告禁刻意衝文/洗版", "evidence": "內文以『感恩日記』包裝，大量植入『超碼系統』『太陽盛德導師』『全球志工會議』等特定宗教/身心靈團體用語，並附 richestlife.com 連結與整首該團體歌曲(中英對照)導流，屬變相宗教/團體置入式宣傳洗版。同板 index 3710 為疑似 AI 生成之感恩長文(湊文跡象)。", "action": "建議檢視是否為團體系統性洗文，必要時刪除導流宣傳文。無版主死板，僅記錄供裁量。"}
+    ]}
+  ]
+}

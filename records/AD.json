@@ -1,0 +1,12 @@
+{
+  "board": "AD",
+  "moderators": [],
+  "rules": "未取得板規（置底為97下學期社課行事曆，非板規）；依通用 PTT 規則（等同站規）判定。本板為台大廣告社。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 1942, "last_time": "Mon May 11 10:05:36 2026", "last_aid": "1g0JbqNN"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "1941-1942", "checked": 2, "violation_count": 1, "violations": [
+      {"index": 1941, "aid": "1dq6-6qr", "title": "[廣告] 大沐老師獨木舟暑期營", "author": "lily5355", "types": ["廣告/招生業配", "跨板無關"], "severity": "中", "rule": "通用站規：與板旨無關之商業廣告/招生", "evidence": "本板為台大廣告社內部社務板，作者張貼外部商業營隊『大沐老師獨木舟暑期營』招生廣告並附 Google 表單報名連結，與社團板旨無關，屬外部商業招生廣告洗版。", "action": "建議刪除外部商業廣告文。無版主死板，僅記錄供裁量。"}
+    ]}
+  ]
+}

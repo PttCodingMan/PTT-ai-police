@@ -1,0 +1,10 @@
+{
+  "board": "AGEC-TEAMS",
+  "moderators": [],
+  "rules": "未取得板規（置底為各球隊資訊，非板規）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 376, "last_time": "Mon Sep  7 20:22:42 2015", "last_aid": "1LzNPMF3"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "376-376", "checked": 1, "violation_count": 0, "violations": []}
+  ]
+}

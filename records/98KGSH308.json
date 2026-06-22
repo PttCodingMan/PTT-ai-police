@@ -1,0 +1,12 @@
+{
+  "board": "98KGSH308",
+  "moderators": [],
+  "rules": "未取得板規（無置底文）；依通用 PTT 規則（等同站規）判定。本板為基隆女中87級308班板。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 258, "last_time": "(index 258 已被作者刪除)", "last_aid": null},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "257-258", "checked": 2, "violation_count": 1, "violations": [
+      {"index": 257, "aid": "1Q09Llxm", "title": "Re: Haha (引述清血管食物健康農場文)", "author": "YAMAHATT(原PO)/SKTFAKER(回文)", "types": ["跨板無關洗版", "農場/養生貼文"], "severity": "中", "rule": "通用站規：與板旨無關內容洗版、養生農場貼文", "evidence": "本板為基隆女中班板，原 PO YAMAHATT 以制式『來澆澆水 大家過的如何?』張貼與板旨無關之『清血管食物』養生農場文(花生/黑木耳/海帶...)，被 Re 引述全文，與其在 A-SI-53-2T/A-SI_2-1T/AGEC89 等多板同一洗版手法。index 258 已被作者自刪。", "action": "建議刪除養生洗版文；YAMAHATT 跨多板系統性洗版，建議向站方檢舉統一處理。"}
+    ]}
+  ]
+}

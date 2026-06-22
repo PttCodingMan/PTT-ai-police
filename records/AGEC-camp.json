@@ -1,0 +1,10 @@
+{
+  "board": "AGEC-camp",
+  "moderators": [],
+  "rules": "未取得板規（置底為比賽時間/隊長電話等公告，非板規）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 99, "last_time": "Sun Jun 19 17:09:18 2011", "last_aid": "1D_Rp1Q7"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "99-99", "checked": 1, "violation_count": 0, "violations": []}
+  ]
+}

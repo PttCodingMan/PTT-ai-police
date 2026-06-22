@@ -1,0 +1,12 @@
+{
+  "board": "A-do",
+  "moderators": [],
+  "rules": "未取得板規，依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 935, "last_time": "Sat Jun 20 2026 (KOTD轉錄編輯)", "last_aid": "1gDbQHwf"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "926-935", "checked": 10, "violation_count": 1, "violations": [
+      {"index": 0, "aid": "(多篇 926-935)", "title": "整批跨板轉貼/離題洗版", "author": "KOTD/sunnyC等", "types": ["跨板轉貼未說明", "離題洗版"], "severity": "低", "rule": "通用站規：跨板轉貼/與板旨無關洗版", "evidence": "本板為『星國◎阿杜祝你快樂』(歌手阿杜) fan board，近期最新10篇幾乎全為由 Gossiping/Aviation/Property_M 等板轉貼之新聞與舊站務筆戰存檔(如 928/929『對於KOTD/MACABRE事件的看法』2002年站長爭議轉錄)，與板旨阿杜完全無關，由特定使用者(KOTD)當作個人封存區使用。", "action": "無版主，且為事實上管理者自行封存於死板，建議低度處理或不處理，僅記錄離題現象供參考"}
+    ]}
+  ]
+}

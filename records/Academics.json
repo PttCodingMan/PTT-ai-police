@@ -1,0 +1,12 @@
+{
+  "board": "Academics",
+  "moderators": [],
+  "rules": "未取得板規（無置底板規文）；依通用 PTT 規則（等同站規）判定。本板為西洋占星社板。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 578, "last_time": "Thu Jun 23 15:51:36 2022", "last_aid": "1Yj1kAUc"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "577-578", "checked": 2, "violation_count": 1, "violations": [
+      {"index": 578, "aid": "1Yj1kAUc", "title": "[情報] 十二星座外遇引爆點 (推文含廣告)", "author": "vkvk(推文)", "types": ["推文廣告/拉客"], "severity": "中", "rule": "通用站規：推文廣告、拉客導流", "evidence": "本文為占星情報文(尚屬板旨相關)，但 vkvk 於推文中張貼廣告:『推薦一位算命及姓名學老師 目前line上粉絲已超過1萬人...可以加她的line:@agb3080r 她會算紫微斗數還會看姓名學』，為明顯之推文商業廣告/拉客。", "action": "建議刪除該廣告推文並視情況水桶 vkvk。本文本體無違規。"}
+    ]}
+  ]
+}

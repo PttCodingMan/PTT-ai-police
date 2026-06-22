@@ -1,0 +1,12 @@
+{
+  "board": "AdvEduUK",
+  "moderators": [],
+  "rules": "AdvEduUK板規(修正Apr2012)：禁討論犯法行為；禁買賣貨幣/盜版；禁人身攻擊/不雅/引戰/改他人推噓文；禁張貼常業賺錢營利文(含網拍/家教/修改翻譯，含內容簽名檔與連結)；禁無關本板主題；禁直接轉錄/三行內文章/注音文；非板主不得用[公告]。",
+  "rules_source": "置底文 [公告]英國留學遊學板AdvEduUK板規 修正APR2012 (robbycheng)",
+  "watermark": {"last_index": 25000, "last_time": "Fri May 22 14:10:08 2026", "last_aid": "1g3_D3FY"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "24999-25000", "checked": 2, "violation_count": 1, "violations": [
+      {"index": 25000, "aid": "1g3_D3FY", "title": "[心得]PTE說寫不卡關，突破門檻關鍵在這裡", "author": "goldeneyes", "types": ["業配/常業營利招生", "廣告連結"], "severity": "中", "rule": "板規4 禁張貼具常業賺錢目的之營利文(含家教)及其內容/簽名檔/連結", "evidence": "以『心得』包裝，通篇感謝特定家教『Candice先生 Ben老師』並附官網 candiceclass.com、LINE@、FB、IG 全套導流連結，屬留學家教常業招生業配文，違反板規第4條禁營利家教文。", "action": "建議依板規4刪文，視情節警告/水桶。(同批 index 24999 為真實留學課程心得，無違規)"}
+    ]}
+  ]
+}

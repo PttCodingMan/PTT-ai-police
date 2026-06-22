@@ -1,0 +1,12 @@
+{
+  "board": "AGEC89",
+  "moderators": [],
+  "rules": "未取得板規（無置底文）；依通用 PTT 規則（等同站規）判定。本板為台大農經系B89班板。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 2033, "last_time": "Wed May  3 21:49:11 2017", "last_aid": "1P2T_Rsj"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "2033-2033", "checked": 1, "violation_count": 1, "violations": [
+      {"index": 2033, "aid": "1P2T_Rsj", "title": "Re: [閒聊] 講話 (內容為腎病健康農場文)", "author": "YAMAHATT", "types": ["跨板無關洗版", "農場連結貼文"], "severity": "中", "rule": "通用站規：與板旨無關內容、純貼農場連結洗版", "evidence": "本板為農經系班板，作者 YAMAHATT 借閒聊串貼出與班板旨無關之 myhealth911.com『十個信號說明腎不好』健康農場連結文，與其在 A-SI-53-2T/A-SI_2-1T/A-SI-55-1T 同一作者同一『來澆澆水』洗版手法。", "action": "建議刪除農場連結文；同帳號跨多板洗版，建議向站方/群組檢舉統一處理。"}
+    ]}
+  ]
+}

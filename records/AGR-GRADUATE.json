@@ -1,0 +1,22 @@
+{
+  "board": "AGR-GRADUATE",
+  "moderators": [],
+  "rules": "1.本版提供研究生工讀/專討/迎新送舊等事宜 2.可供學弟妹專業提問 3.增進研究生情誼 4.嚴禁謾罵與人身攻擊(請轉HATE版) 5.歡迎畢業同學回來。本板為台大農藝系研究生板，系務活動止於 2015，2025 起遭外部 ID 當轉貼場。",
+  "rules_source": "置底文 [版規]千篇一律仍要看的版規 (funkfu, aid 12_L8ejQ)",
+  "watermark": {"last_index": 1235, "last_time": "Sun Jul 20 14:14:42 2025", "last_aid": "1eV8bJqG"},
+  "scans": [
+    {
+      "scanned_at": "2026/06/22",
+      "range": "1226-1235",
+      "checked": 10,
+      "violation_count": 4,
+      "violations": [
+        {"index": 1231, "aid": "1dk7hwk-", "title": "(空白標題/無內容)", "author": "KMT", "types": ["空白文/無實質內容", "亂版"], "severity": "中", "rule": "板規/通用：空白無內容、佔板", "evidence": "無標題、內文僅一行編輯紀錄『※ 編輯: KMT (103.5.140.169 日本)』，為空殼佔板文。", "action": "建議刪文。"},
+        {"index": 1232, "aid": "1eFvg_3d", "title": "Fw: [新聞] 住戶怒告全社區15人", "author": "KOTD", "types": ["跨板轉貼與板旨無關", "離題洗版"], "severity": "中", "rule": "板規第2條：禁與本版非相關文章(水桶一週)", "evidence": "由 KOTD 信箱轉錄 Property_M 社區管委會糾紛新聞，與農藝研究生板旨完全無關。", "action": "建議刪文；與 1233/1235 同屬 KOTD/KMT 系統性離題轉貼，建議向站方檢舉。"},
+        {"index": 1233, "aid": "1eUmcvtV", "title": "Fw: [問卦] 買房遇到惡鄰居就完蛋了嗎", "author": "KOTD", "types": ["跨板轉貼與板旨無關", "離題八卦", "推文不當言論"], "severity": "中", "rule": "板規第2條(禁無關文章)；通用：暴力/不當推文", "evidence": "轉錄 Gossiping 惡鄰居問卦至農藝板；推文含『除掉是最保險的』『直接扁他一頓最快』等暴力性發言。", "action": "建議刪文。"},
+        {"index": 1235, "aid": "1eV8bJqG", "title": "Fw: [爆卦] 台派女神徐閉正被青鳥大量切割中", "author": "KMT", "types": ["政治文(非政治板)", "人身攻擊/戰文", "跨板轉貼"], "severity": "高", "rule": "板規第2條(禁無關)、第4條(禁謾罵人身攻擊)；通用：政治戰文", "evidence": "轉錄 Gossiping 政治口水文(青鳥/側翼/造謠互告)至農藝研究生板，含人身攻擊與政治引戰，明顯違反禁謾罵條款。", "action": "建議刪文；KOTD/KMT 自 2025 起把此死板當政治/八卦轉貼場，建議整批處理並向站方檢舉。"}
+      ],
+      "skipped": [{"index": 1234, "reason": "回傳內容超過 token 上限(約 59KB)讀取失敗，研判為同類 KOTD/KMT 大型離題轉貼文，待補讀。"}]
+    }
+  ]
+}

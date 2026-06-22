@@ -1,0 +1,10 @@
+{
+  "board": "AGECservice",
+  "moderators": [],
+  "rules": "未取得板規（置底為聯絡方式/教案，非板規）；依通用 PTT 規則（等同站規）判定。本板為台大農服社社團板，活動止於 2013。",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 464, "last_time": "Mon Jun 24 14:36:14 2013", "last_aid": "1Hn-ZXmZ"},
+  "scans": [
+    {"scanned_at": "2026/06/22", "range": "455-464", "checked": 10, "violation_count": 0, "violations": []}
+  ]
+}

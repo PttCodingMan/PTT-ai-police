@@ -1,0 +1,12 @@
+{
+  "board": "A-SI-53-2T",
+  "moderators": [],
+  "rules": "未取得板規（置底僅有 [公告] ID對照表，非板規）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 2002, "last_time": "Fri Jun  9 23:26:29 2017", "last_aid": "1PEhuerq"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "1999-2002", "checked": 4, "violation_count": 1, "violations": [
+      {"index": 2000, "aid": "1PEaKSrY/1PEhtIsa/1PEhuerq", "title": "[情報] 低磷膳食 / 陽痿吃7種食物補腎 / 糖尿病早餐4大(同作者連發3篇)", "author": "YAMAHATT", "types": ["跨板無關洗版", "農場連結貼文", "短時間同作者重複洗文"], "severity": "中", "rule": "通用站規：與板旨無關內容洗版、純貼農場連結、短時間同作者重複發文", "evidence": "本板為『兵役◎53期2梯政戰士』同梯板，作者 YAMAHATT 於 2017/06/09 同日連發3篇養生農場文(myhealth911.com連結)，開頭皆為制式『來澆澆水 大家過的如何?』後接與板旨完全無關的健康/壯陽/腎病飲食內容，明顯為衝文數/導流洗版。", "action": "建議刪除該批農場洗版文；若帳號持續可水桶。屬無版主死板，僅記錄供裁量"}
+    ]}
+  ]
+}

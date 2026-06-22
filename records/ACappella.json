@@ -1,0 +1,12 @@
+{
+  "board": "ACappella",
+  "moderators": [],
+  "rules": "未取得板規（置底為人口販賣徵人玩笑文，非板規）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 2868, "last_time": "Mon Apr 27 09:37:50 2026", "last_aid": "1fxhtmi5"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "2868-2868", "checked": 1, "violation_count": 1, "violations": [
+      {"index": 2868, "aid": "1fxhtmi5", "title": "宜蘭阿卡貝拉徵選", "author": "cghitomi09", "types": ["純貼連結無說明", "缺分類標籤"], "severity": "低", "rule": "通用站規：純貼連結無說明、標題缺分類標籤", "evidence": "內文僅一條 FB 分享連結，無任何文字說明；標題亦無分類標籤。內容屬板旨相關(阿卡貝拉徵選)故僅低度。", "action": "建議請發文者補充說明內容與分類，或鎖文提醒。"}
+    ]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "board": "A-SI_2-1T",
+  "moderators": [],
+  "rules": "未取得板規（無置底文）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 215, "last_time": "Sun Jan 16 17:52:57 2022", "last_aid": "1Xu-hxTA"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "213-215", "checked": 3, "violation_count": 1, "violations": [
+      {"index": 214, "aid": "1P2SueMC", "title": "Re: [閒聊] 這裡還有人嗎? (內容為帕金森病健康農場文)", "author": "YAMAHATT", "types": ["跨板無關洗版", "農場連結貼文"], "severity": "中", "rule": "通用站規：與板旨無關內容、純貼農場連結", "evidence": "本板為兵役政戰士同梯板，作者 YAMAHATT 借閒聊串貼出與板旨無關之 myhealth911.com 帕金森病健康農場連結文，與 A-SI-53-2T 同一作者同一洗版手法。另 index 213 為純空白內文之 Re 文(過短無實質內容，低度)。", "action": "建議刪除農場連結文；無版主死板，僅記錄供裁量"}
+    ]}
+  ]
+}

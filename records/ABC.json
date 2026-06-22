@@ -1,0 +1,10 @@
+{
+  "board": "ABC",
+  "moderators": [],
+  "rules": "未取得板規（置底為首引表/叫牌範例等橋藝教學，非板規）；依通用 PTT 規則（等同站規）判定",
+  "rules_source": "PTT站規(通用rubric)",
+  "watermark": {"last_index": 2455, "last_time": "Mon Jul 20 01:05:13 2020", "last_aid": "1V57rBaT"},
+  "scans": [
+    {"scanned_at": "2026/06/21", "range": "2454-2455", "checked": 2, "violation_count": 0, "violations": []}
+  ]
+}
